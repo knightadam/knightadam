@@ -37,8 +37,9 @@
 
 ## 📊 数据
 
-![knightadam's GitHub stats](https://github-readme-stats.vercel.app/api?username=knightadam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=knightadam&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=knightadam&theme=tokyonight)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=knightadam&theme=tokyonight)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=knightadam&theme=tokyonight)
 
 ---
 
