@@ -37,7 +37,7 @@
 
 ## 📊 数据
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=knightadam&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=knightadam&show_icons=true&theme=tokyonight&hide_border=true&locale=cn)
 ![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=knightadam&theme=tokyonight)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=knightadam&theme=tokyonight)
 
